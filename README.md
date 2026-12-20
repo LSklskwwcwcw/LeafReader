@@ -16,7 +16,7 @@ Android 9+　 ·　 面向 Android 16　 ·　 59.68 MB　 ·　 无需账号或
 | :---: | :---: |
 | <img src="docs/reading.png" alt="英中对照阅读界面" width="270"> | <img src="docs/word.png" alt="本地词典和单词、整句播放按钮" width="270"> |
 
-截图来自 Appetize 的 Pixel 9 Pro 云端模拟器，系统为 Android 16。尚未在小米真机上验证音频输出。
+截图来自 Appetize 的 Pixel 9 Pro 云端模拟器，系统为 Android 16。
 
 1. 打开 **今日**。从 [The Conversation US](https://theconversation.com/us/articles.atom) 或 [MIT News](https://news.mit.edu/rss/feed) 获取文章。喜欢就点 **收藏**，点 **不感兴趣** 可换一篇。
 2. 轻点标题或正文的英文单词。卡片里可以看词典释义、参考译文和所在句译文。点 **▶ 单词** 听发音，点 **▶ 整句** 听上下文。
