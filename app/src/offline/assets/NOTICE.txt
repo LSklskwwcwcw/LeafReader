@@ -1,0 +1,35 @@
+一页外刊 0.5.0 · 离线组件
+ECDICT © Linwei, MIT
+https://github.com/skywind3000/ECDICT
+选取单词及短语，保留音标、中文释义和词形，重新分块压缩。
+
+Firefox Translations en → zh-Hans 2.2, MPL-2.0
+https://github.com/mozilla/translations
+Original model files (unmodified), names, SHA-256 and exact distribution URLs:
+model.enzh.intgemm.alphas.bin
+4e5accc141373565ddc8fa1565bceaa8d0c3482a82cab8131c719ebcc6c2157c
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/a7ff7d5e-e67e-406c-a34b-a7edea35b10e.bin
+srcvocab.enzh.spm
+bd9b65504acc6d9726dd281f7defc2adb7c2c22d0688fe2f84697de25197c8c5
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/ea98c52c-58dc-45d5-af23-38f2b029d020.spm
+trgvocab.enzh.spm
+aded6993c36e440284d11cec3f6b8aef9c0e43188a772d80be342a713adf223d
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/bddbda68-d4d2-4317-a0a1-119caa47525e.spm
+lex.50.50.enzh.s2t.bin
+4a5e5827788060f1d718a8132b69440929387514a045796e9b77f935db68c055
+https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/translations-models/da8fccc0-31df-4665-9703-96d36606e019.bin
+
+Bergamot Translator, MPL-2.0
+https://github.com/browsermt/bergamot-translator
+https://registry.npmjs.org/@browsermt/bergamot-translator/-/bergamot-translator-0.4.9.tgz
+Emscripten glue version v0.4.5+4917c11
+https://github.com/browsermt/bergamot-translator/tree/4917c11
+Source for the modified worker is provided directly in assets/mt/worker.js inside this APK. The model files are available inside the APK in assets/mt and at the URLs above.
+
+SVOX Pico English (US) © 2008–2009 SVOX AG, 2009 Android Open Source Project
+Echogarden @echogarden/svoxpico-wasm 0.2.0 (Apache 2.0)
+https://github.com/echogarden-project/svoxpico-wasm
+Redistributed binary language data, renamed only (analysis.bin, voice.bin):
+https://github.com/naggety/picotts/tree/master/pico/lang (en-US_ta.bin, en-US_lh0_sg.bin)
+https://android.googlesource.com/platform/external/svox/+/master/pico/lang/
+
